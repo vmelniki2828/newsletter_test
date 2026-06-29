@@ -1,0 +1,2 @@
+.layout { display: flex; min-height: 100vh; background: #f4f5f9; }
+.main { flex: 1; margin-left: 240px; padding: 32px; min-height: 100vh; }

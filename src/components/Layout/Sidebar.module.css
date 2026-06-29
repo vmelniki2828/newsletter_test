@@ -1,0 +1,16 @@
+.sidebar { width:240px;min-height:100vh;background:#1a1a2e;display:flex;flex-direction:column;padding:0;position:fixed;left:0;top:0;bottom:0; }
+.brand { display:flex;align-items:center;gap:10px;padding:24px 20px;border-bottom:1px solid rgba(255,255,255,0.08); }
+.brandIcon { font-size:24px; }
+.brandName { font-size:16px;font-weight:700;color:#fff; }
+.nav { flex:1;padding:16px 12px;display:flex;flex-direction:column;gap:4px; }
+.link { display:flex;align-items:center;gap:10px;padding:11px 14px;border-radius:10px;color:rgba(255,255,255,0.6);text-decoration:none;font-size:14px;font-weight:500;transition:all 0.2s; }
+.link:hover { background:rgba(255,255,255,0.08);color:#fff; }
+.link.active { background:linear-gradient(135deg,#667eea,#764ba2);color:#fff; }
+.link svg { font-size:18px;flex-shrink:0; }
+.userBlock { display:flex;align-items:center;gap:10px;padding:16px;border-top:1px solid rgba(255,255,255,0.08); }
+.avatar { width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex-shrink:0; }
+.userInfo { flex:1;min-width:0; }
+.userName { font-size:13px;font-weight:600;color:#fff;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis; }
+.userEmail { font-size:11px;color:rgba(255,255,255,0.4);margin:2px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis; }
+.logout { background:none;border:none;cursor:pointer;color:rgba(255,255,255,0.4);font-size:18px;padding:4px;border-radius:6px;transition:color 0.2s; }
+.logout:hover { color:#fff; }
